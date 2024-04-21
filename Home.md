@@ -1,1 +1,1 @@
-https://wiki.rebirthofthenight.com/wiki/Main_Page
+https://rotn.wiki.gg/wiki/Rebirth_of_the_Night_Wiki
